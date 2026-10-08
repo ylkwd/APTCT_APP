@@ -1,0 +1,241 @@
+/*===========================================
+ * BEGIN - Custom Fonts
+ *===========================================*/
+
+@font-face {
+	font-family: GentiumPlus-I;
+	src: url('../customFont2/GentiumPlus-I.ttf');
+}
+
+@font-face {
+	font-family: GentiumPlus-R;
+	src: url('../customFont2/GentiumPlus-R.ttf');
+}
+
+@font-face {
+	font-family: GentiumUnicode2016;
+	src: url('../customFont2/GentiumUnicode2016.ttf');
+}
+/*===========================================
+ * END - Custom Fonts
+ *===========================================*/
+
+html {
+	background-color: rgb(53, 58, 63);
+	min-height: 100%;
+}
+
+body{
+	/* font-family: GentiumPlus-I, GentiumPlus-R, Arial, "Helvetica Neue", Helvetica;  */
+	background-color: white;
+	height: 100%;
+}
+
+/* Show preloader before the website loads all the resources */
+.preloader {
+	position: fixed;
+	width: 100vw;
+	height: 100vh;
+	z-index: 9999;
+	background-color: rgb(53, 58, 63);
+	color: white;
+	font-family: Impact; /* Same font as that in the logo */
+}
+.preloader p{
+	position: relative;
+	display: block;
+	width: 100%;
+	text-align: center;
+	top: 50%;
+	transform: translateY(-50%)
+}
+/******/
+
+.themeBG{
+	background-color: rgb(53, 58, 63);
+}
+
+.footer{
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	align-items: center;
+ 	justify-content: center;
+	width: 100%;
+	min-height: 70px;
+	padding: 8px;
+	text-align: center;
+	color: white;
+}
+
+
+#navbarImage{
+	height: 80px;
+	width: auto;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+.customTable{
+	table-layout: fixed;
+}
+
+.customTableTh{
+	position: sticky;
+	top: 0;
+	box-shadow: 0px 3px 3px -1px rgba(0,0,0,0.4);
+	background-color: white;
+	font-weight: normal;
+}
+
+/*
+.vertical-space{
+	border-left: 12px solid transparent;
+}
+*/
+
+.visAlignTd{
+	border-right: 3px solid black;
+	border-left: 3px solid black;
+}
+.visAlignTd:first-of-type {
+	border-left:none;
+}
+.visAlignTd:last-of-type {
+	border-right:none;
+}
+	
+.visAlignBtn{
+	width: 36px;
+	height: 36px;
+	color: black;
+	font-weight: bold;
+	font-size: 20px;
+	border: 1px solid black;
+	border-radius: 3px;
+	margin: 3px 5px;
+	transition: font-size .4s, width .4s, height .4s;
+	background-color: white;
+	white-space: nowrap; 
+	overflow: hidden;
+	text-overflow: string;
+}
+.visAlignBtn:hover{
+	width: 60px;
+	height: 60px;
+	font-size: 35px;
+	cursor: zoom-in;
+}
+
+.hoverCell{
+	transition: font-size .4s, color .4s, background-color .4s;
+}
+.hoverCell:hover{
+	cursor: zoom-in;
+	font-size: 35px;
+	color: black !important;
+	background-color: white !important;
+	
+}
+
+/* Modify and delete buttons in previous transcriptions*/
+.btn-action{
+	background: transparent;
+}
+.btn-action:hover{
+	color: white;
+	background-color: rgb(53, 58, 63);
+}
+/******/
+
+
+
+
+/*For removing button highlight after key press in Bootstrap*/
+.btn:focus {
+	outline: none;
+	box-shadow: none;
+}
+/*****/
+
+
+
+/*Keyboard keys*/
+.letter{
+	width: 40px;
+	height: 40px;
+	transition: transform .2s;
+}
+
+.diacritic{
+	width: 50px;
+	height: 50px;
+	font-size: 25px;
+	transition: transform .2s;
+}
+
+.letter:hover, .diacritic:hover{
+	transform: scale(1.3);
+}
+
+.letter[disabled]:hover, .diacritic[disabled]:hover{
+	transform: none;
+}
+
+.grayCell{
+	background-color: lightgray;
+}
+/*****/
+
+
+
+/* Plus-minus symbols for collapsible keyboard sections*/
+.plusMinusSymbolBtn::after{
+	content: "\2212";
+	float: right;
+}
+
+.plusMinusSymbolBtn.collapsed::after{
+	content: "\002B";
+}
+/*****/
+
+
+
+/* - Setting normal font weight for IPA and extIPA table headers
+ * - Vertical middle alignment for chart cells 
+ */
+#Keyboard-IPA th, #Keyboard-extIPA th{
+	font-weight: normal;
+}
+
+#Keyboard-IPA td, #Keyboard-extIPA td{
+	vertical-align: middle;
+}
+/*****/
+
+
+/* Grab and grabbing cursors when pointer is on charts*/
+.grabbable {
+	cursor: move; /* fallback if grab cursor is unsupported */
+	cursor: grab;
+	cursor: -moz-grab;
+	cursor: -webkit-grab;
+}
+
+/* (Optional) Apply a "closed-hand" cursor during drag operation. */
+.grabbable:active {
+	cursor: grabbing;
+	cursor: -moz-grabbing;
+	cursor: -webkit-grabbing;
+}
+/*****/
+
+
+
+/* Typing animation for standard and client cards*/
+@keyframes blink {50% { color: transparent }}
+.loader__dot { animation: 1s blink infinite }
+.loader__dot:nth-child(2) { animation-delay: 250ms }
+.loader__dot:nth-child(3) { animation-delay: 500ms }
+/*****/

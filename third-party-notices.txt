@@ -1,0 +1,36 @@
+Third-party notices for APTCT_Offline
+Downloaded package assets retain their original license headers.
+The exact asset URLs and SHA-256 hashes are recorded in dependencies.json.
+
+jQuery 3.5.1 - MIT
+Source: https://raw.githubusercontent.com/jquery/jquery/3.5.1/LICENSE.txt
+Local license: vendor/jquery/LICENSE.txt
+
+jQuery UI 1.12.1 - MIT
+Source: https://raw.githubusercontent.com/jquery/jquery-ui/1.12.1/LICENSE.txt
+Local license: vendor/jquery-ui/LICENSE.txt
+
+Popper.js 1.16.1 - MIT
+Source: https://raw.githubusercontent.com/popperjs/popper-core/v1.16.1/LICENSE.md
+Local license: vendor/popper/LICENSE.md
+
+Bootstrap 4.5.2 - MIT
+Source: https://raw.githubusercontent.com/twbs/bootstrap/v4.5.2/LICENSE
+Local license: vendor/bootstrap/LICENSE
+
+Font Awesome Free 5.14.0 - Icons CC BY 4.0, fonts SIL OFL 1.1, code MIT
+Source: https://raw.githubusercontent.com/FortAwesome/Font-Awesome/5.14.0/LICENSE.txt
+Local license: vendor/fontawesome/LICENSE.txt
+
+jsPDF 2.1.1 - MIT
+Source: https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.1.1/jspdf.umd.min.js (embedded license header)
+Local license: vendor/jspdf/LICENSE-jsPDF.txt
+
+jsPDF AutoTable 3.5.13 - MIT
+Source: https://raw.githubusercontent.com/simonbengtsson/jsPDF-AutoTable/v3.5.13/LICENSE.txt
+Local license: vendor/jspdf/LICENSE-AutoTable.txt
+
+TableHTMLExport 2.0.0 - MIT
+Source: https://raw.githubusercontent.com/FuriosoJack/TableHTMLExport/v2.0.0/LICENSE
+Local license: vendor/tableexport/LICENSE
+

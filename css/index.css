@@ -1,0 +1,20 @@
+.infoText {
+	text-align: justify;
+	max-width: 70%;
+	margin: auto;
+}
+
+.smallText{
+	font-size: 10px;
+	margin: auto;
+	max-width: 100%;
+	text-align: center;
+}
+
+.infoBox {
+	border: 0.5px solid rgb(53, 58, 63);
+	border-radius: 15px;
+	padding: 20px 20px 10px 20px;
+	max-width: 70%;
+	margin: auto;
+}
